@@ -29,19 +29,34 @@ const chunkLines = chunks.map((c) => `  "${c}",`).join("\n");
 
 const mainTs = `// One image that sums up the world's news of Thursday, 3 December 2026.
 //
-// The picture is a front-page-style collage of the day's biggest stories:
+// The picture is a dense newspaper front page — "THE WORLD IN ONE DAY" —
+// packing the whole day into a single frame: 13 illustrated story cards
+// plus a column of 16 one-line briefs, every item carrying a headline,
+// a dateline and its source. The drawn stories:
 //
-//   - An oil tanker ablaze in the Strait of Hormuz, the chokepoint of
-//     global oil shipping, under the headline "TANKER ABLAZE IN HORMUZ".
-//   - Kyiv struck again: a European capital skyline with a shattered
-//     building and smoke rising after another strike on the city.
-//   - Nepal declares 3,915 flood-missing dead: the Himalayan valley
-//     villages still drowned by floodwater as the missing from the
+//   - Kyiv mall strike: Russian missiles hit a shopping centre in the
+//     Obolon district, killing at least four — the lead story.
+//   - November hottest ever recorded: +2.05\u00B0C above preindustrial,
+//     a preliminary Copernicus record for the month.
+//   - India 850-seat bill: Delhi moves to expand parliament to 850
+//     seats in a sweeping delimitation shake-up.
+//   - Hormuz tanker mine claim: Tehran says a tanker struck a sea mine
+//     on an "unauthorized" southern route out of the strait.
+//   - Kim ends China visit: North Korea's leader wraps up his Beijing
+//     trip with pledges of deeper ties.
+//   - Mauritania boat toll: dozens of migrants dead after a boat
+//     capsizes off the West African coast.
+//   - US jobless claims: weekly filings come in below forecast.
+//   - EU visa curb: Brussels tightens visa rules for third countries
+//     that refuse to take back rejected migrants.
+//   - Nvidia Senate hearing: Jensen Huang faces senators' questions
+//     over AI chip sales to China.
+//   - Gaza tent floods: winter rain swamps the tents of displaced
+//     families across the strip.
+//   - Nepal declares 3,915 flood-missing dead: the missing from the
 //     floods are formally declared dead.
-//   - November hottest ever recorded: +2.05\u00B0C — a thermometer over a
-//     glowing red Earth, marking the warmest November on record.
-//   - Missile debris hits Riyadh tower, 4 hurt: debris and smoke over
-//     a modern glass office tower in the desert capital.
+//   - Missile debris hits Riyadh tower, 4 hurt: debris from an
+//     intercepted missile damages an office tower in the capital.
 //   - Europa Clipper slingshots past Earth: NASA's probe swings by
 //     Earth on its gravity-assist leg out to Jupiter and Europa.
 //
